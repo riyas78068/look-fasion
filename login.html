@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Look Fasion</title>
+</head>
+<body>
+    <style>
+        body{
+            margin: 0%;
+            padding: 0%;
+            background-color:rgb(241, 177, 120) ;
+        }    
+        .head{
+            width: 100%;
+            height: 100%;
+            color: brown;
+            background-color:transparent;
+            display: inline-block;
+            text-align: center;
+            margin-top: 300px;
+        
+        }
+        .a{
+            background-color: brown;
+            color: rgb(0, 0, 0);
+            width: 130px;
+            height: 50px;
+            border-radius: 10px;
+            font-size: larger;
+            margin-bottom: 50px;
+             font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        h1{
+            margin-left: 40%;
+            font-size: 50px;
+            margin-top: 50px;
+           
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .login{
+            background-color:white;
+            color: burlywood;
+            width: 22%;
+            height: 300px;
+            border-radius: 10px;
+            position: absolute;
+            display:none;
+            top: 30%;
+            right: 40%;
+            z-index: 2;
+            padding-left: 20px;
+        }
+        .login h2{
+            margin-left: 35%;
+            font-size: x-large;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .login button{
+            margin-left: 38%;
+            background-color: burlywood;
+            margin-top: 30px;
+            width: 90px;
+            height: 35px;
+            border-radius: 6px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+           
+        }
+        .login input{
+            width: 78%;
+            height: 20px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .login p{
+             font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+             font-size: large;
+        }
+        .overlay{
+                height: 100%;
+                opacity: 50%;
+                width: 2000px;
+                background-color: black;
+                position:absolute;
+                top: 0;
+                left: 0;
+                z-index: 1;
+                display: none;
+        }
+    </style>
+<h1>Look Fasion</h1>
+    <div class="head">
+        <button class="a" onclick="log()" >Login</button>
+    </div>
+
+    <div class="login">
+        <h2>Login</h2>
+        <p>Name</p> 
+        <input type="text" class="name"> 
+        <p>Phone.No</p> 
+        <input type="text" class="num"> 
+        <a href="C:\Users\mohamed riyas\Desktop\Look Fasion\index.html"><button class="b">Login</button></a>
+
+    </div>
+    <div class="overlay"></div>
+    <script>
+        var back=document.querySelector(".overlay")
+        var login=document.querySelector(".login")
+        var b=document.querySelector(".b")
+        var name=document.querySelector(".name")
+
+        function log(){
+          back.style.display="block"
+          login.style.display="block"
+        }
+        b.addEventListener("click",function(){
+            alert("Login Success")
+        })
+    </script>
+</body>
+</html>
